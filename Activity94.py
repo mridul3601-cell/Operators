@@ -1,5 +1,19 @@
-Grade_book = {"John":"95", "Jayden":"83","Emmett":"92","hunter":"78","LeBron":"100"}
-Average = (95+83+92+78+100)/5
-print(Average)
-Name = input("please enter a name")
-Grade_book.get 
+students = {"John": 85, "Jayden": 72, "Emmett": 90, "Hunter": 65, "LeBron": 95}
+
+total = 0
+for score in students.values():
+    total += score
+
+print("Class Average:", total / len(students))
+
+print("Highest Score:", max(students.values()))
+print("Lowest Score:", min(students.values()))
+
+name = input("Enter student name: ")
+grade = students.get(name)
+
+if grade is not None:
+    print("Grade:", grade)
+else:
+    print("Student not found!")
+
